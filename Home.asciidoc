@@ -12,4 +12,4 @@ WARNING: edit mode set to AsciiDoc, but the rendering in GitHub wiki has to be v
 the espp repo URL is https://github.com/gangely/espp
 
 == pages ==
-* link:deepsleep.adoc[Deepsleep]
+* link:deepsleep.adoc[DeepSleep]
