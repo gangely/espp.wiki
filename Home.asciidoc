@@ -10,3 +10,6 @@ NOTE: documentation for my development on ESP32 with MicroPython
 WARNING: edit mode set to AsciiDoc, but the rendering in GitHub wiki has to be verified
 
 the espp repo URL is https://github.com/gangely/espp
+
+== pages ==
+* link:deepsleep.adoc[Deepsleep]
