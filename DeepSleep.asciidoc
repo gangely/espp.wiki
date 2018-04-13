@@ -25,8 +25,9 @@ TIP: answer here:
 * tested with messages directly from the broker and QOS=1
 
 #### how to use `check_msg()` with deepsleep
-* use a time window between the subscription and check_msg
-* maybe there is a solution with the broker
+* use a time window between the subscription and `check_msg`; a counted loop with `check_msg` will do
+* the esp32 should publish a 'ready to receive' notification 
+* TODO: maybe there is a solution with the broker or more options from `mqtt.robust`
 
 ### output are not active during deepsleep
 * software solution: ??
