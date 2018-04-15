@@ -1,15 +1,34 @@
 = espp wiki
 Doc Writer gangely
 v1.0, 2018-04-11
-:toc:
 
 Welcome to the espp wiki!
 
-NOTE: documentation for my development on ESP32 with MicroPython
+* this is the documentation for my development on ESP32 with MicroPython
+** interfacing sensors
+** collecting data
+** MQTT publishing (on WiFi)
+** MQTT subscribing 
+* the URL of the espp repo is https://github.com/gangely/espp
+interfacing sensors:
+* DHT22
+* ADC: reading 5VDC or battery
 
-WARNING: edit mode set to AsciiDoc, but the rendering in GitHub wiki has to be verified
+== to sort ==
+interfacing peripherals:
+* LED2
 
-the espp repo URL is https://github.com/gangely/espp
+using MQTT:
+* publish the DHT22 measures
+* subscribe LED2
+
+topics used:
+* esp32/bat
+* esp32/dht
+* esp32/led
+* esp32/status
 
 == pages ==
 * link:DeepSleep[DeepSleep]
+
+
