@@ -10,11 +10,13 @@ Welcome to the espp wiki!
 ** MQTT publishing (on WiFi)
 ** MQTT subscribing 
 * the URL of the espp repo is https://github.com/gangely/espp
+
+== to sort ==
+
 interfacing sensors:
 * DHT22
 * ADC: reading 5VDC or battery
 
-== to sort ==
 interfacing peripherals:
 * LED2
 
