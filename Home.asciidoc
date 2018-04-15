@@ -7,30 +7,35 @@ Welcome to the espp wiki!
 * this is the documentation for my development on ESP32 with MicroPython
 ** interfacing sensors
 ** collecting data
-** MQTT publishing (on WiFi)
-** MQTT subscribing 
+** WiFi MQTT publishing and subscribing 
 * the URL of the espp repo is https://github.com/gangely/espp
+
+== pages ==
+
+* link:DeepSleep[DeepSleep]
 
 == to sort ==
 
-interfacing sensors:
-* DHT22
-* ADC: reading 5VDC or battery
+interfacing:
 
-interfacing peripherals:
-* LED2
+* sensors input
+** DHT22
+** ADC: reading 5VDC or battery
+* outputs
+** LED2
 
 using MQTT:
-* publish the DHT22 measures
+
+* publish the DHT22 and ADC data
 * subscribe LED2
 
 topics used:
+
 * esp32/bat
 * esp32/dht
 * esp32/led
 * esp32/status
 
-== pages ==
-* link:DeepSleep[DeepSleep]
+
 
 
