@@ -1,7 +1,7 @@
 = Hardware Setup of the ESP32
 :TOC:
 
-the first SBC used for this development is the NodeMCU 32S (see pinout below) 
+the first SBC used for this development is the link:https://www.shenzhen2u.com/NodeMCU-32S[NodeMCU 32S] (see pinout below) 
 
 == DHT22
 
