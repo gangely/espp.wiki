@@ -1,0 +1,25 @@
+= Hardware Setup of the ESP32
+:TOC:
+
+== DHT22
+
+wiring of the AM2302 (wired version):
+
+* red → 3.3V
+* yellow, data → 15 (GPIO15)
+* black → GND
+
+wiring to the Lolin32:
+
+image::https://www.rototron.info/wp-content/uploads/MQTT_DHT_03.jpg[DHT22 on Lolin32,400,float="right"]
+ 
+== ADC 
+
+voltage divider:
+
+bat or 5VDC -- 100K -- GPIO36 -- 100K // 10nF -- 0V
+
+== Pinout 
+
+=== NodeMCU 32S
+image:http://www.shenzhen2u.com/image/catalog/Module/NodeMCU-32S/nodemcu_32s_pin.png[NodeMCU-32S,600]
