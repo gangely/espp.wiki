@@ -4,16 +4,28 @@ v1.0, 2018-04-11
 
 Welcome to the espp wiki!
 
-* this is the documentation for my development on ESP32 with MicroPython
+* this documentation is about development on ESP32 with MicroPython
 ** interfacing sensors
 ** collecting data
 ** WiFi MQTT publishing and subscribing 
 * the URL of the espp repo is https://github.com/gangely/espp
 
-== pages ==
+== common setup ==
+the following is a common trunk for all the sub-projects, and comprises HW/SW installation and configuration
+
+=== link:Hardware-Setup[Hardware setup]
+
+* connect the sensors to the ESP32
+
+=== Software setup
+
+. on the ESP32: install uPython and the MQTT library
+. on the broker: install and start Mosquitto
+. on the workstation(s): link:Paho-MQTT[install Paho MQTT]
+
+== notes about the ESP32
 
 * link:DeepSleep[DeepSleep]
-* link:Hardware-Setup[Hardware Setup]
 
 == to sort ==
 
