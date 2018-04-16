@@ -1,6 +1,8 @@
 = Hardware Setup of the ESP32
 :TOC:
 
+the first SBC used for this development is the NodeMCU 32S (see pinout below) 
+
 == DHT22
 
 wiring of the AM2302 (wired version):
@@ -9,15 +11,19 @@ wiring of the AM2302 (wired version):
 * yellow, data → 15 (GPIO15)
 * black → GND
 
-wiring to the Lolin32:
+example of wiring of the four-pin version to the Lolin32:
 
 image::https://www.rototron.info/wp-content/uploads/MQTT_DHT_03.jpg[DHT22 on Lolin32,400,float="right"]
  
 == ADC 
 
-voltage divider:
+voltage divider: the center tap in connected to GPIO36, labelled `SVP` on the NodeMCU
 
 bat or 5VDC -- 100K -- GPIO36 -- 100K // 10nF -- 0V
+
+== LED
+
+nothing to do on the NodeMCU: we are using the blue LED connected to GPIO2
 
 == Pinout 
 
