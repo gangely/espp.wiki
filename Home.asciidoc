@@ -13,16 +13,9 @@ Welcome to the espp wiki!
 == pages ==
 
 * link:DeepSleep[DeepSleep]
+* link:Hardware-Setup[Hardware Setup]
 
 == to sort ==
-
-interfacing:
-
-* sensors input
-** DHT22
-** ADC: reading 5VDC or battery
-* outputs
-** LED2
 
 using MQTT:
 
