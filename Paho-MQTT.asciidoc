@@ -1,0 +1,25 @@
+= Paho-MQTT Python
+
+this page is about the _Python_ version of Paho MQTT
+
+* main site: https://eclipse.org/paho/clients/python/
+* source: https://github.com/eclipse/paho.mqtt.python
+* doc PyPi: link:https://pypi.python.org/pypi/paho-mqtt[paho-mqtt 1.3.1]
+** [this version] supports Python 2.7.9+ or 3.4+, with limited support for Python 2.7 before 2.7.9
+
+== Installation
+paho-mqtt is installed with pip; check the Python version 
+
+=== install pip
+either install the distro package, or:
+
+. download link:https://bootstrap.pypa.io/get-pip.py[get-pip.py]
+. `python get-pip.py`
+
+=== install paho-mqtt 
+----
+pip install paho-mqtt
+----
+
+== Configuration
+nothing more has to be done
