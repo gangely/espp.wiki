@@ -1,5 +1,6 @@
 # Notes about DeepSleep 
 :sectnums:
+:TOC:
 
 use of deepsleep on the ESP32, with MicroPython mqtt.simple library
 
