@@ -1,6 +1,7 @@
 = Paho-MQTT Python
+:TOC:
 
-this page is about the _Python_ version of Paho MQTT
+This page is about installing the _Python_ version of Paho MQTT
 
 Paho MQTT can be installed on any machine (desktop, laptop) running Python. +
 The Paho MQTT library provides a client class for publishing messages or subscribe to topics.
