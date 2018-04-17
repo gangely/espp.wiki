@@ -10,9 +10,9 @@ Welcome to the espp wiki!
 ** collecting data
 ** MQTT publishing and subscribing; in WiFi 
 
-== the repository and the sub-projects
+== the repository and the subprojects
 * the URL of the espp repo is https://github.com/gangely/espp
-* sub-projects are found in the following sub-folders:
+* ready to use subprojects are found in the following subfolders:
 ** link:https://github.com/gangely/espp/dht-pub[dht-pub]: publishing DHT measurements
 ** link:https://github.com/gangely/espp/led-dht-ds[led-dht-ds]: LED commands and DHT publishing, version with DeepSleep
 * see more info in link:https://github.com/gangely/espp/blob/master/README.md[README.md]
