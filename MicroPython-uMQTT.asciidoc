@@ -1,0 +1,55 @@
+= Install MicroPython uMQTT library
+:TOC:
+
+== Source
+source on GitHub link:https://github.com/micropython/micropython-lib/tree/master/[micropython-lib] or link:https://pypi.org/[PyPi.org]
+
+* link:https://pypi.org/project/micropython-umqtt.simple/[micropython-umqtt.simple]
+* link:https://pypi.org/project/micropython-umqtt.robust/[micropython-umqtt.robust]
+
+== Installation
+packages can be installed directly on the ESP32 with the `upip` module
+
+run on ESP32: +
+----
+>>> import upip
+>>> upip.install('micropython-umqtt.robust')
+----
+
+files installed on the ESP32: +
+----
+/lib/umqtt/robust.py
+/lib/umqtt/simple.py
+---- 
+
+== Methods
+
+=== umqtt.simple
+
+----
+>>> import umqtt.simple
+>>> dir(umqtt.simple)
+['__class__', '__file__', '__name__', 'hexlify', 'socket', 'struct',
+ 'MQTTException', 'MQTTClient']
+>>> dir(MQTTClient)
+['__class__', '__init__', '__module__', '__name__', '__qualname__',
+ 'connect', 'disconnect', '_send_str', '_recv_len', 'set_callback',
+ 'set_last_will', 'ping', 'publish', 'wait_msg', 'subscribe', 'check_msg']
+----
+
+=== umqtt.robust
+
+----
+>>> import umqtt.robust
+>>> dir(umqtt.robust)
+['__class__', '__file__', '__name__', 'utime', 'simple', 'MQTTClient']
+>>> dir(MQTTClient)
+['__class__', '__init__', '__module__', '__name__', '__qualname__',
+ 'DEBUG', 'connect', 'disconnect', 'log', '_send_str', '_recv_len',
+ 'set_callback', 'set_last_will', 'ping', 'publish', 'wait_msg',
+ 'subscribe', 'check_msg', 'DELAY', 'delay', 'reconnect']
+----
+
+== Difference between `umqtt.robust` and `umqtt.simple`
+
+see note: link:https://github.com/micropython/micropython-lib/tree/master/umqtt.robust#persistent-and-non-persistent-mqtt-servers[Persistent and non-persistent MQTT servers]
