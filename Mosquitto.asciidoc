@@ -28,7 +28,7 @@ man mosquitto_pub
 ----
 persistence true
 ----
-* optionally, review other parameters in the section 'Persistence'
+* optionally, review the other parameters in the section 'Persistence'
 
 == Verification and test
 
