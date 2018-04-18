@@ -26,7 +26,7 @@ the following setup is a common trunk for all the sub-projects, and comprises HW
 
 === Software setup
 
-. on the ESP32: install uPython and the MQTT library
+. on the ESP32: link:../MicroPython-uMQTT[the Micropython MQTT library]
 . on the broker: link:../Mosquitto[install and start Mosquitto]
 . on the workstation(s): link:../Paho-MQTT[install Paho MQTT]
 
