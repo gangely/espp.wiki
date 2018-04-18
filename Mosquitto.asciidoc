@@ -17,7 +17,18 @@ man mosquitto_pub
 . install the `mosquitto` package found in your distro
 . start the `mosquitto` service; if using `systemd`: +
   `systemclt enable --now mosquitto`
-. nothing more to do, the default configuration will do
+
+== Configuration
+* the default configuration should work in most cases
+* if using deepsleep, change the following parameter
+
+=== Persistence
+* see the note link:https://github.com/micropython/micropython-lib/tree/master/umqtt.robust#persistent-and-non-persistent-mqtt-servers[Persistent and non-persistent MQTT servers]
+* to activate persistence, add to `mosquitto.conf` +
+----
+persistence true
+----
+* optionally, review other parameters in the section 'Persistence'
 
 == Verification and test
 
