@@ -8,7 +8,7 @@ source on GitHub link:https://github.com/micropython/micropython-lib/tree/master
 * link:https://pypi.org/project/micropython-umqtt.robust/[micropython-umqtt.robust]
 
 == Installation
-packages can be installed directly on the ESP32 with the `upip` module
+packages can be installed directly on the ESP32 with the `upip` module, providing the ESP32 is connected to the LAN and has access to Internet
 
 run on ESP32: +
 ----
