@@ -52,4 +52,5 @@ files installed on the ESP32: +
 
 == Difference between `umqtt.robust` and `umqtt.simple`
 
-see note: link:https://github.com/micropython/micropython-lib/tree/master/umqtt.robust#persistent-and-non-persistent-mqtt-servers[Persistent and non-persistent MQTT servers]
+see note: link:https://github.com/micropython/micropython-lib/tree/master/umqtt.robust#what-does-it-mean-to-be-robust-[What does it mean to be "robust" ?] 
+
