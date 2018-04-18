@@ -33,7 +33,7 @@ PORT     STATE SERVICE
 === MQTT publication and subscription
 open two terminals:
 
-. in first terminal:
+* in first terminal:
 ----
 mosquitto_sub -d -t 'test/topic' -v
 ----
@@ -42,7 +42,7 @@ mosquitto_sub -d -t 'test/topic' -v
 mosquitto_pub -d -t 'test/topic' -m "Hello World"
 ----
 
-example:
+example of output:
 
 * in first terminal: +
 ----
