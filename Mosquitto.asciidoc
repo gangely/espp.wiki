@@ -1,7 +1,16 @@
 = Installing and starting Mosquitto
 :TOC:
 
-Mosquitto is the MQTT broker. It can run on any machine, and a good choice for a host is a server running 24/7.
+== Info
+Mosquitto is the MQTT broker. +
+It can run on any machine inside a LAN; a good choice for a host is a server running 24/7.
+
+Doc: man pages +
+----
+man mosquitto
+man mosquitto_sub
+man mosquitto_pub
+----
 
 == Installation and service
 
