@@ -1,0 +1,73 @@
+= Installing and starting Mosquitto
+:TOC:
+
+Mosquitto is the MQTT broker. It can run on any machine, and a good choice for a host is a server running 24/7.
+
+== Installation and service
+
+. install the `mosquitto` package found in your distro
+. start the `mosquitto` service; if using `systemd`: +
+  `systemclt enable --now mosquitto`
+. nothing more to do, the default configuration will do
+
+== Verification and test
+
+=== Port 1883
+* verify if port 1883 is open +
+----
+nmap -p1883 <brokerhostname>
+----
+* example: +
+----
+~/ nmap -p1883 hc1                                  
+
+Starting Nmap 7.60 ( https://nmap.org ) at 2018-03-15 11:37 CET
+Nmap scan report for hc1 (192.168.0.10)
+Host is up (0.00068s latency).
+rDNS record for 192.168.0.10: nas
+
+PORT     STATE SERVICE
+1883/tcp open  mqtt
+----
+
+=== MQTT publication and subscription
+open two terminals:
+
+. in first terminal:
+----
+mosquitto_sub -d -t 'test/topic' -v
+----
+* in second terminal: +
+----
+mosquitto_pub -d -t 'test/topic' -m "Hello World"
+----
+
+example:
+
+* in first terminal: +
+----
+~/ mosquitto_sub -d -t 'test/topic' -v
+Client mosqsub|3338-pp249 sending CONNECT
+Client mosqsub|3338-pp249 received CONNACK
+Client mosqsub|3338-pp249 sending SUBSCRIBE (Mid: 1, Topic: test/topic, QoS: 0)
+Client mosqsub|3338-pp249 received SUBACK
+Subscribed (mid: 1): 0
+Client mosqsub|3338-pp249 sending PINGREQ
+Client mosqsub|3338-pp249 received PINGRESP
+Client mosqsub|3338-pp249 sending PINGREQ
+Client mosqsub|3338-pp249 received PINGRESP
+[.. waiting publish ..]
+Client mosqsub|3338-pp249 received PUBLISH (d0, q0, r0, m0, 'test/topic', ... (11 bytes))
+test/topic Hello World
+Client mosqsub|3338-pp249 sending PINGREQ
+Client mosqsub|3338-pp249 received PINGRESP
+[.. waiting publish ..]
+----
+* in second terminal: +
+----
+~/ mosquitto_pub -d -t 'test/topic' -m "Hello World"
+Client mosqpub|3359-pp249 sending CONNECT
+Client mosqpub|3359-pp249 received CONNACK
+Client mosqpub|3359-pp249 sending PUBLISH (d0, q0, r0, m1, 'test/topic', ... (11 bytes))
+Client mosqpub|3359-pp249 sending DISCONNECT
+----
