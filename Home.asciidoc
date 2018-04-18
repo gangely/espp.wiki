@@ -8,14 +8,14 @@ Welcome to the espp wiki!
 * this documentation is about development on ESP32 with MicroPython
 ** interfacing sensors
 ** collecting data
-** MQTT publishing and subscribing; in WiFi 
+** MQTT publishing and subscribing (WiFi only) 
 
 == the repository and the subprojects
 * the URL of the espp repo is https://github.com/gangely/espp
 * ready to use subprojects are found in the following subfolders:
 ** link:https://github.com/gangely/espp/dht-pub[dht-pub]: publishing DHT measurements
 ** link:https://github.com/gangely/espp/led-dht-ds[led-dht-ds]: LED commands and DHT publishing, version with DeepSleep
-* see more info in link:https://github.com/gangely/espp/blob/master/README.md[README.md]
+* see more info in link:https://github.com/gangely/espp/blob/master/README.asciidoc[README]
 
 == common setup ==
 the following setup is a common trunk for all the sub-projects, and comprises HW/SW installation and configuration
@@ -27,8 +27,8 @@ the following setup is a common trunk for all the sub-projects, and comprises HW
 === Software setup
 
 . on the ESP32: install uPython and the MQTT library
-. on the broker: install and start Mosquitto
-. on the workstation(s): link:Paho-MQTT[install Paho MQTT]
+. on the broker: link:../Mosquitto[install and start Mosquitto]
+. on the workstation(s): link:../Paho-MQTT[install Paho MQTT]
 
 == in the wiki
 
