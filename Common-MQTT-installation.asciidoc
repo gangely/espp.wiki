@@ -1,8 +1,31 @@
 = Common MQTT Installation
 :TOC:
 
+== Info
+This page is about building the MQTT chain used for the different `espp` subprojects: the broker is the MQTT server, the ESP32 and the workstation(s) are MQTT clients.
+
+All the software used is written in Python or MicroPython:
+* Mosquitto for the broker
+* MicroPython MQTT for the ESP32
+* Paho MQTT Python for the workstation(s) (laptop, desktop, RPi or other ARM SBCs, ..)
+
 == On the ESP32
+prerequisite:
+
+* have MicroPython installed and accessed through REPL
+* the ESP32 must be configured in STAtion mode, connected to the WiFi AP and have access to Internet
+
+### MQTT libraries
+* follow instructions on the wiki page: link:../MicroPython-uMQTT[install the MicroPython MQTT libraries]
+* the following libraries will be installed and ready: `mqtt.simple` and `mqtt.robust`
 
 == On the broker
 
+### Mosquitto
+* follow the wiki page: link:../Mosquitto[install and start Mosquitto]
+
 == On the workstation
+
+### Python and Paho MQTT
+* prerequisite: have Python 2.7.9+ or Python 3.4+ installed
+* follow the wiki page: link:../Paho-MQTT[install Paho MQTT client]
