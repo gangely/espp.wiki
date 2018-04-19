@@ -23,6 +23,7 @@ prerequisite:
 
 ### Mosquitto
 * follow the wiki page: link:../Mosquitto[install and start Mosquitto]
+* tip: link:../Mosquitto#verification-and-test[verification and test] can also be handy to check the MQTT clients
 
 == On the workstation
 
