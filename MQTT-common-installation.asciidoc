@@ -5,6 +5,7 @@
 This page is about building the MQTT chain used for the different `espp` subprojects: the broker is the MQTT server, the ESP32 and the workstation(s) are MQTT clients.
 
 All the software used is written in Python or MicroPython:
+
 * Mosquitto for the broker
 * MicroPython MQTT for the ESP32
 * Paho MQTT Python for the workstation(s) (laptop, desktop, RPi or other ARM SBCs, ..)
