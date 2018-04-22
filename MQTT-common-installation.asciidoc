@@ -17,7 +17,7 @@ prerequisite:
 * the ESP32 must be configured in STAtion mode, connected to the WiFi AP and have access to Internet
 
 ### MQTT libraries
-* follow instructions on the wiki page: link:../MicroPython-uMQTT[install the MicroPython MQTT libraries]
+* follow instructions on the wiki page: link:MicroPython-uMQTT[install the MicroPython MQTT libraries]
 * the following libraries will be installed and ready: `mqtt.simple` and `mqtt.robust`
 
 == On the broker
