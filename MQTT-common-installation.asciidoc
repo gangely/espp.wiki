@@ -23,11 +23,11 @@ prerequisite:
 == On the broker
 
 ### Mosquitto
-* follow the wiki page: link:../Mosquitto[install and start Mosquitto]
-* tip: link:../Mosquitto#verification-and-test[verification and test] can also be handy to check the MQTT clients
+* follow the wiki page: link:Mosquitto[install and start Mosquitto]
+* tip: link:Mosquitto#verification-and-test[verification and test] can also be handy to check the MQTT clients
 
 == On the workstation
 
 ### Python and Paho MQTT
 * prerequisite: have Python 2.7.9+ or Python 3.4+ installed
-* follow the wiki page: link:../Paho-MQTT[install Paho MQTT client]
+* follow the wiki page: link:Paho-MQTT[install Paho MQTT client]
