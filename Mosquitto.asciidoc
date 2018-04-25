@@ -19,25 +19,43 @@ man mosquitto_pub
   `systemclt enable --now mosquitto`
 
 == Configuration
-* the default configuration should work in most cases
-* if using deepsleep, change the following parameter
 
-=== Persistence
-* see the note link:https://github.com/micropython/micropython-lib/tree/master/umqtt.robust#persistent-and-non-persistent-mqtt-servers[Persistent and non-persistent MQTT servers]
-* to activate persistence, add to `mosquitto.conf` +
+* the default configuration should work in most cases
+* when sending commands, a configuration with persistence is necessary if the destination device can not be always connected (as the ESP32 in deepsleep)
+
+=== Adding Persistence
+see the note link:https://github.com/micropython/micropython-lib/tree/master/umqtt.robust#persistent-and-non-persistent-mqtt-servers[Persistent and non-persistent MQTT servers]
+
+to activate persistence:
+
+. add to `/etc/mosquitto/mosquitto.conf`
++
 ----
-persistence true
+### my setting for espp ###                                                                                                  
+persistence true                                                               
+persistence_file mosquitto.db                                                  
+persistence_location /var/lib/mosquitto/                                     
+###########################                                                   
 ----
-* optionally, review the other parameters in the section 'Persistence'
+. create the folder `/var/lib/mosquitto/`, owned by `mosquitto` user
++ 
+----
+mkdir /var/lib/mosquitto
+chown mosquitto:mosquitto /var/lib/mosquitto
+----
++
+check later that the file `mosquitto.db` is well created in this folder
 
 == Verification and test
 
 === Port 1883
-* verify if port 1883 is open +
+* verify if port 1883 is open
++
 ----
 nmap -p1883 <brokerhostname>
 ----
-* example: +
+* example:
++
 ----
 ~/ nmap -p1883 hc1                                  
 
@@ -54,17 +72,20 @@ PORT     STATE SERVICE
 open two terminals:
 
 * in first terminal:
++
 ----
 mosquitto_sub -d -t 'test/topic' -v
 ----
-* in second terminal: +
+* in second terminal:
++
 ----
 mosquitto_pub -d -t 'test/topic' -m "Hello World"
 ----
 
 example of output:
 
-* in first terminal: +
+* in first terminal:
++
 ----
 ~/ mosquitto_sub -d -t 'test/topic' -v
 Client mosqsub|3338-pp249 sending CONNECT
@@ -83,7 +104,8 @@ Client mosqsub|3338-pp249 sending PINGREQ
 Client mosqsub|3338-pp249 received PINGRESP
 [.. waiting publish ..]
 ----
-* in second terminal: +
+* in second terminal: 
++
 ----
 ~/ mosquitto_pub -d -t 'test/topic' -m "Hello World"
 Client mosqpub|3359-pp249 sending CONNECT
