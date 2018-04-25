@@ -14,9 +14,7 @@ use of deepsleep on the ESP32, with MicroPython mqtt.simple library
 
 ### a single `check_msg(`) does not catch any message
 * in a counted loop, `check_msg(`) does catch message while the loop is running
-* message sent outside the loop are lost: where?
-
-TIP: answer here:
+* message sent when the ESP32 in not subscribed are lost
 
 #### when is a message accepted
 * messages from a topic are accepted right _after_ the subscription
@@ -26,9 +24,7 @@ TIP: answer here:
 * tested with messages directly from the broker and QOS=1
 
 #### how to use `check_msg()` with deepsleep
-* use a time window between the subscription and `check_msg`; a counted loop with `check_msg` will do
-* the esp32 should publish a 'ready to receive' notification 
-* TODO: maybe there is a solution with the broker or more options from `mqtt.robust`
+* configure the broker for persistence; see link:Mosquitto#Persistence[Persistence]
 
 ### output are not active during deepsleep
 * software solution: ??
