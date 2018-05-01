@@ -8,6 +8,25 @@ source on GitHub link:https://github.com/micropython/micropython-lib/tree/master
 * link:https://pypi.org/project/micropython-umqtt.robust/[micropython-umqtt.robust]
 
 == Installation
+=== copy files
+. download the zipped files ''micropython-umqtt.robust-1.0.tar.gz'' and  ''micropython-umqtt.simple-1.3.4.tar.gz'' from the former location in a local ''umqtt'' folder
+. unzip the files ''simple.py'' and ''robust.py''
+. copy ''simple.py'' and ''robust.py'' in a ''/umqtt'' folder on the ESP32
++
+----
+cp umqtt/*.py /pyboard/umqtt
+----
+
+=== with upip 
+DO NOT use this method: there is a problem with the SSL certificate not being validated
+----
+>>> upip.install('micropython-umqtt.robust')                      
+Installing to: /lib/                                                                                                        
+Warning: pypi.python.org SSL certificate is not validated                                    
+Error installing 'micropython-umqtt.robust': Package not found, packages may be partially installed                         
+----
+
+
 packages can be installed directly on the ESP32 with the `upip` module, providing the ESP32 is connected to the LAN and has access to Internet
 
 run on ESP32: +
